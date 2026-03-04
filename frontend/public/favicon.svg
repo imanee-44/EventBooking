@@ -1,0 +1,10 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Peak Layer 1 (Dark/Muted) -->
+  <path d="M16 4L29 28H3L16 4Z" fill="#71717a" fill-opacity="0.2"/>
+  <!-- Peak Layer 2 (Mid Green) -->
+  <path d="M16 8L26 26H6L16 8Z" fill="#8bfb6d" fill-opacity="0.4"/>
+  <!-- Peak Layer 3 (Neon Green) -->
+  <path d="M16 12L23 24H9L16 12Z" fill="#8bfb6d"/>
+  <!-- Sigma Symbol -->
+  <path d="M13 16H19L16 19L19 22H13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
